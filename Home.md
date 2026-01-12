@@ -9,7 +9,7 @@ PokéCard Hub no es solo una base de datos; es el centro de entrenamiento defini
 
 ## 🎖️ El Equipo de Líderes
 Cada sección de esta web está bajo la tutela de un experto:
-* **Misael (Líder 👑):** Gestión de repositorio, revisión de Pull Requests y dirección técnica.
+* **Misael (Scrum Master 👑):** Gestión de repositorio, revisión de Pull Requests y dirección técnica.
 * **Brock 🪨:** Especialista en Estructura (HTML/Bootstrap) y robustez del código.
 * **Lillie 👒:** Directora de Estética, Tipografía y Diseño de interfaz.
 * **Red 🧢:** Encargado de Acción (Lógica de JS) y dinamismo del sitio.
