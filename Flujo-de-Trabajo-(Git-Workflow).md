@@ -1,4 +1,4 @@
-# 🔄 Página 4: Flujo de Trabajo (Git Workflow)
+# 🔄 Flujo de Trabajo (Git Workflow)
 
 Para que **PokéCard Hub** crezca de forma ordenada, todos los entrenadores debemos seguir el mismo "camino de evolución" al programar. Este flujo garantiza que el código en la rama principal (`main`) siempre sea estable, funcional y profesional.
 
